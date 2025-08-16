@@ -1,0 +1,85 @@
+   body{
+    margin: 0;
+    padding: 0;
+       min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ 
+  
+    background-color: #140a3b;
+} 
+ 
+ .heart{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    transform: rotate(-45deg);
+    position: relative;
+    margin: 20%;
+    box-shadow : -10px 10px 90px #f20044 ;
+    animation: heart 0.6s linear infinite;
+ }
+ @keyframes heart{
+    0%{
+        transform: rotate(-45deg) scale(1.07);
+    }
+    80%{
+        transform: rotate(-45deg) scale(1.0);
+    }
+    100%{
+        transform: rotate(-45%)scale(0.8);
+    }
+ }
+.heart:before{
+    content: '';
+    position: absolute;
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    top: -40%;
+    border-radius: 75px;
+    box-shadow : -10px 10px 90px #f20044 ;
+}
+.heart:after{
+    content: '';
+    position: absolute;
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    right: -40%;
+    border-radius: 75px;
+} 
+button{
+    padding: 16px 32px;
+    background-color: black;
+    border: none;
+    color: white;
+    border-radius: 100px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+button::after{
+    content: '';
+    position: absolute;
+    height: 107%;
+    width: 102%;
+  border-radius: 1000px;
+  background-image: linear-gradient(to bottom right,#008cff,#e100ff);
+  z-index: -1;
+}
+button:hover{
+    z-index: 0;
+    box-shadow: 40px 0 100px #008cff ,  -40px 0 100px #e100ff;
+}
+.image{
+    height: 30%;
+    width: 30%;
+    opacity: 0.3;
+}
+.image:hover{
+    opacity: 1;
+}
